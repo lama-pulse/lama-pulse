@@ -1,4 +1,5 @@
-<img src="hero.png" alt="Lama Alanazi, Data Analyst" width="100%">
+
+<img src="banner.png" alt="Lama Alanazi, Data Analyst" width="100%">
 
 A Physics graduate with hands-on experience in data analysis, systems operations, and traffic signal monitoring. I turn operational and research data into clear insights and practical solutions.
 
@@ -16,15 +17,20 @@ A Physics graduate with hands-on experience in data analysis, systems operations
 <a href="https://github.com/kahrhm2970-source/nasaq"><img src="./nasaq.png" width="49%" alt="CulturaMatch"></a>
 </p>
 
-## Research & Innovation
+## Patent
 - **Magnetic semiconductor**: granted patent (SAIP / KACST)
+
+## Research
 - **Gd-doped ZnO**: graduation project in spintronics
+
+## Training
+- **SASO** (Saudi Standards, Metrology and Quality Organization): training in standards and specifications
+- **KACST** (King Abdulaziz City for Science and Technology): research training
 
 ## Certificates
 CAPM® (PMI) · Power BI, Business Data Analytics · Oracle Database SQL · Python Programming · Microsoft SharePoint Online
 
 ## Tools
-Excel · Power BI · SQL · Python · SharePoint · Aconex
-
+Excel · Power BI · SQL · Python · Origin (OriginLab) · SharePoint · Aconex
 ## Connect
 [Portfolio](https://lama-pulse.github.io) · [LinkedIn](https://www.linkedin.com/in/lama-alanazi28) · [GitHub](https://github.com/lama-pulse) · Riyadh, Saudi Arabia
